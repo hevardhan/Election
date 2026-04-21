@@ -1,0 +1,34 @@
+[
+  {
+    "shard_id": 1,
+    "election_subtype": "AC-GENERAL",
+    "subtype_value": "32-AC-GENERAL-3-60",
+    "pages": [
+      1
+    ],
+    "candidates": [
+      {
+        "name": "SAHIDUL ALAM",
+        "details": "Party : | Gana Suraksha Party | Status : | Accepted | State : | Assam | Constituency : | BISWANATH | View more",
+        "state": "Assam",
+        "constituency": "BISWANATH",
+        "profile_url": "https://affidavit.eci.gov.in/show-profile/eyJpdiI6IjBaVmowNkFVUnZoaXlJSFpyZVpQeGc9PSIsInZhbHVlIjoiVHM0NjhhSE9LLzlSYzR6ekpNemNJZz09IiwibWFjIjoiYWJmOTU5NDM4OGVhYTE4NDY3NWNkNzc0YzJhMDBkNmMxYWEzZmM2NzM0MWEwMmE4NjFlZjJiOTM1MDkzMDAwYSIsInRhZyI6IiJ9/eyJpdiI6IlJNcERSeTFzZU1JSDRFalVQcFJ0RHc9PSIsInZhbHVlIjoiVU5Ka0ZoNVZtdHM0Ky9oUmZLU2VWdz09IiwibWFjIjoiMDA4NDkwMDlhZTk4NjA1Y2EzMWMwNTQxMjIyODg3NTNlYTE0OTlmYTNkYjkzY2M2MzYzZjcyOWI4OTIzNDcyZiIsInRhZyI6IiJ9/eyJpdiI6ImhOemFEbldIZDNTbnFRdEpoUG5ialE9PSIsInZhbHVlIjoiOFdDdXphMWxXWkR1YTR0UHc0eUhyQT09IiwibWFjIjoiZjExZWYwNzI0YTkzYzY3Mjk5OGVjZTUyNzQ4YmM5M2E0ZmZkY2JjMTVhODM2ZDExMWQ2MjcwYzYwNWI5OGRjNSIsInRhZyI6IiJ9/eyJpdiI6ImhhWWdDQW1jNnpSd2d0ZWdPZUJsOEE9PSIsInZhbHVlIjoiYkJIR0l5ZCtNcm1nYjYyaXZNUWNqQT09IiwibWFjIjoiNWI2YTI1YzYyM2ZlZjg0OGMzNWZkYzI1MWUwOTY2MGM4MjJiNDRjNTJhMTU1ZmFkMmQxZmU1NzNjY2EyMDMxOSIsInRhZyI6IiJ9/eyJpdiI6IjdQQmt0eXBEcWE4RVE1Nzh3NVZnTFE9PSIsInZhbHVlIjoiUHVUdmhvT3JqejJwUjdLUHJ6RG1iZz09IiwibWFjIjoiODU4YzMyYWRiYTEwYmZlYjhkMTQyM2ZkZWY3YTA5MDVkMTM3NDk2Y2QwZjE4NzkyMzJmMzA4ZmQzNGEzNmI4MSIsInRhZyI6IiJ9",
+        "election_subtype": "AC-GENERAL",
+        "subtype_value": "32-AC-GENERAL-3-60",
+        "page": 1,
+        "row_index": 1
+      },
+      {
+        "name": "SAHIDUL ALAM",
+        "details": "Party : | Gana Suraksha Party | Status : | Accepted | State : | Assam | Constituency : | BISWANATH | View more",
+        "state": "Assam",
+        "constituency": "BISWANATH",
+        "profile_url": "https://affidavit.eci.gov.in/show-profile/eyJpdiI6InlldFd0dmhYRE1NakVwOHZNZ3FCdUE9PSIsInZhbHVlIjoieTl6NlZoNGE1UzFJc2NQWmtMWGtBQT09IiwibWFjIjoiMDYyZTRjM2ZmYzFkNzM5NjczNTcxZWI5ZGYzMWY1YzkzMjFkMTI1NzJjNzMyMThjYzA5Y2JjNDQ0MDM0ZmNkMiIsInRhZyI6IiJ9/eyJpdiI6ImczS3ppSG0yUzI4RHdHZElBZ0h6SUE9PSIsInZhbHVlIjoiREJpdGp2Sm15MmlYY3VnTm4xbTV3Zz09IiwibWFjIjoiNGRiYWFjNTFmYTc3ZThlYzBhNGM3YmZjMzBmZDM4M2Q4MGEwN2VjMGQzZDEyOWUxODA2MTM2MGJjNjQzYzQxZSIsInRhZyI6IiJ9/eyJpdiI6Ii9qWGlDK0xrak1SYVhadUs2WVAwQ3c9PSIsInZhbHVlIjoiWElTb05SYjhZZHNxZmRJT2lXNVVPQT09IiwibWFjIjoiMzViOWYxMjY2NGMxMWY4MjM4YmYwOGRkOTU3ZTUxNWY4ZGRjMDA4ZWM0ZmU0ZWJjNGU3NGQ1MTI1YWQxMjRhYyIsInRhZyI6IiJ9/eyJpdiI6IkVaeWo4Rk9qTTR0UTNoYjVLb01qMUE9PSIsInZhbHVlIjoiUytHMWNIejRNTEpzUTVLUlZSSDdaZz09IiwibWFjIjoiYjMzOTQ2MjU2NDlhMWQ1NmFhZTc5OTMxN2FiNmQyZGQ5MzJjZGZiOTBhMzgzMDg0MjNiNGYyNzcxM2FjNzViYyIsInRhZyI6IiJ9/eyJpdiI6IjNHbDZERCtvNW5tM1lXeDVMTW5COUE9PSIsInZhbHVlIjoiaE5sNFFxYXJJV0JIQmRZbHQwdytMQT09IiwibWFjIjoiNjY1YTc2OWM0ZTkxZGI3M2E2MzQ1YjIzOGQzZWZjZTMyMGVkMzMxYzFlZWM2OTkxN2Q5MGFmNGZlOTJmMDBjNyIsInRhZyI6IiJ9",
+        "election_subtype": "AC-GENERAL",
+        "subtype_value": "32-AC-GENERAL-3-60",
+        "page": 1,
+        "row_index": 2
+      }
+    ]
+  }
+]

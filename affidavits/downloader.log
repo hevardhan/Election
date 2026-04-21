@@ -1,0 +1,31 @@
+2026-04-21 11:45:24,702 [INFO] ============================================================
+2026-04-21 11:45:24,702 [INFO] ECI Affidavit Downloader
+2026-04-21 11:45:24,702 [INFO] Election: Assembly GEN-BYE-Election-MAR-MAY-2026
+2026-04-21 11:45:24,702 [INFO] Output:   D:\Election\affidavits
+2026-04-21 11:45:24,702 [INFO] Workers:  4
+2026-04-21 11:45:24,702 [INFO] Headless: True
+2026-04-21 11:45:24,702 [INFO] ============================================================
+2026-04-21 11:45:24,711 [INFO] 
+--- Phase 1: Collecting candidate list ---
+2026-04-21 11:45:24,711 [INFO] Using interactive state filter 'Assam' -> state code 'S03'.
+2026-04-21 11:45:24,712 [INFO] === Collecting candidates for AC-GENERAL ===
+2026-04-21 11:45:28,083 [INFO]   Page 1: +10 candidates (total: 10)
+2026-04-21 11:45:30,247 [INFO] Total candidates after filters: 2
+2026-04-21 11:45:30,247 [INFO] 
+--- Phase 2: Building page shards ---
+2026-04-21 11:45:30,250 [INFO] Prepared 1 shards.
+2026-04-21 11:45:30,250 [INFO] 
+--- Phase 3: Downloading affidavits ---
+2026-04-21 11:45:42,770 [INFO] Shard 1 complete: downloaded=2 skipped=0 errors=0
+2026-04-21 11:45:42,937 [INFO] 
+============================================================
+2026-04-21 11:45:42,937 [INFO] DONE
+2026-04-21 11:45:42,937 [INFO]   Candidates indexed : 2
+2026-04-21 11:45:42,937 [INFO]   Page shards        : 1
+2026-04-21 11:45:42,937 [INFO]   Downloaded PDFs    : 2
+2026-04-21 11:45:42,937 [INFO]   Skipped            : 0
+2026-04-21 11:45:42,944 [INFO]   Errors             : 0
+2026-04-21 11:45:42,944 [INFO]   Elapsed time       : 0:00:45
+2026-04-21 11:45:42,945 [INFO]   Aggregate log      : D:\Election\affidavits\download_log.csv
+2026-04-21 11:45:42,945 [INFO]   Candidates file    : D:\Election\affidavits\candidates.json
+2026-04-21 11:45:42,945 [INFO] ============================================================
